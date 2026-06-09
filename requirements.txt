@@ -1,0 +1,6 @@
+anthropic
+pandas
+openpyxl
+requests
+beautifulsoup4
+duckduckgo-search
