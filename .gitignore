@@ -1,6 +1,7 @@
 .env
 *.xlsx
 *.csv
+!data/*.csv
 *.log
 __pycache__/
 *.pyc

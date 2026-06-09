@@ -1,0 +1,506 @@
+qs_rank_us,qs_rank_global,university,placement_email,career_services_url,status
+1,1,Massachusetts Institute of Technology,hiremit@mit.edu,https://capd.mit.edu/employers/,found
+2,4,Stanford University,recruiting@stanford.edu,https://beam.stanford.edu/employers,found
+3,4,Harvard University,mcs@fas.harvard.edu,https://ocs.fas.harvard.edu/employers,found
+4,5,California Institute of Technology,career@caltech.edu,https://career.caltech.edu/employers,found
+5,10,University of Chicago,daw@uchicago.edu,https://careeradvancement.uchicago.edu/employers,found
+6,12,University of Pennsylvania,careerservices@vpul.upenn.edu,https://careerservices.upenn.edu/employers,found
+7,14,Princeton University,recruiting@princeton.edu,https://careerdevelopment.princeton.edu/employers,found
+8,16,Columbia University,careereducation@columbia.edu,https://www.careereducation.columbia.edu/employers,found
+9,20,Yale University,careerstrategy@yale.edu,https://ocs.yale.edu/channels/employers/,found
+10,22,Cornell University,recruiting@cornell.edu,https://recruit.cornell.edu/employers,found
+11,23,Johns Hopkins University,homewood.recruit@jhu.edu,https://studentaffairs.jhu.edu/careers/employers/,found
+12,24,University of California Berkeley,ocr@berkeley.edu,https://career.berkeley.edu/employers/,found
+13,33,Duke University,careeremployer@duke.edu,https://studentaffairs.duke.edu/career/employers,found
+14,34,Northwestern University,nca@northwestern.edu,https://careers.northwestern.edu/employers/,found
+15,36,University of Michigan,ucc@umich.edu,https://careercenter.umich.edu/employers/,found
+16,37,Carnegie Mellon University,erelate@andrew.cmu.edu,https://www.cmu.edu/career/employers/,found
+17,38,University of California Los Angeles,recruiting@career.ucla.edu,https://career.ucla.edu/employers/,found
+18,50,New York University,recruitment@nyu.edu,https://www.nyu.edu/careercenter/employers.html,found
+19,55,Georgetown University,careercenter@georgetown.edu,https://careercenter.georgetown.edu/employers/,found
+20,57,University of Texas at Austin,career.services@austin.utexas.edu,https://utexas.joinhandshake.com/employers,found
+21,58,University of Wisconsin Madison,info@careers.wisc.edu,https://careers.wisc.edu/employers/,found
+22,60,Georgia Institute of Technology,careercenter@gatech.edu,https://career.gatech.edu/employers,found
+23,62,University of Illinois Urbana-Champaign,careercenter@illinois.edu,https://www.careercenter.illinois.edu/employers/,found
+24,64,University of Washington,employers@careers.uw.edu,https://careers.uw.edu/employers/,found
+25,66,University of California San Diego,careercenter@ucsd.edu,https://career.ucsd.edu/employers/,found
+26,68,Purdue University,hire@purdue.edu,https://www.cco.purdue.edu/Employers/,found
+27,70,Boston University,bucareer@bu.edu,https://www.bu.edu/careers/employers/,found
+28,72,Emory University,cpdrecruiting@emory.edu,https://www.careers.emory.edu/employers/,found
+29,76,University of Southern California,careers@usc.edu,https://careers.usc.edu/employers/,found
+30,80,Pennsylvania State University,interviewing@psu.edu,https://careerservices.psu.edu/employers,found
+31,83,Vanderbilt University,recruiting@vanderbilt.edu,https://career.vanderbilt.edu/employers/,found
+32,87,Ohio State University,careerquestions@osu.edu,https://career.osu.edu/employers/,found
+33,90,University of Notre Dame,recruitstudents@nd.edu,https://careerdevelopment.nd.edu/employers/,found
+34,93,Dartmouth College,srs@dartmouth.edu,https://careers.dartmouth.edu/employers/,found
+35,95,Rice University,ccd@rice.edu,https://careers.rice.edu/employers,found
+36,98,University of Minnesota,career@umn.edu,https://career.umn.edu/employers/,found
+37,101,Tufts University,careercenter@tufts.edu,https://careers.tufts.edu/employers/,found
+38,104,Rutgers University,careers@echo.rutgers.edu,https://careers.rutgers.edu/employers,found
+39,107,Case Western Reserve University,employers@case.edu,https://www.case.edu/career/employers/,found
+40,110,University of Florida,hire-ufgators@ufl.edu,https://career.ufl.edu/employers/,found
+41,115,University of California Davis,employerengagement@ucdavis.edu,https://icc.ucdavis.edu/employers/,found
+42,118,University of California Santa Barbara,employer.services@sa.ucsb.edu,https://career.ucsb.edu/employers/,found
+43,121,Michigan State University,careerservices@csp.msu.edu,https://careernetwork.msu.edu/employers/,found
+44,124,University of Rochester,career.center@rochester.edu,https://www.rochester.edu/careercenter/employers/,found
+45,127,Lehigh University,careercenter@lehigh.edu,https://career.lehigh.edu/employers,found
+46,130,University of Colorado Boulder,career@colorado.edu,https://www.colorado.edu/careers/employers/,found
+47,135,University of Maryland,ucc-recruiting@umd.edu,https://www.careercenter.umd.edu/employers/,found
+48,140,Indiana University,iucareer@iu.edu,https://career.indiana.edu/employers/,found
+49,145,Arizona State University,careerservices@asu.edu,https://career.asu.edu/employers/,found
+50,150,University of Virginia,careers@virginia.edu,https://career.virginia.edu/employers/,found
+51,155,Brown University,recruiting@brown.edu,https://www.brown.edu/academics/college/careers/employers,found
+52,158,Washington University in St Louis,hiretalent@wustl.edu,https://wustl.joinhandshake.com/employers,found
+53,162,University of Pittsburgh,employer@pitt.edu,https://www.career.pitt.edu/employers,found
+54,165,University of California Irvine,career@uci.edu,https://career.uci.edu/employers/,found
+55,170,Northeastern University,huskycareers@northeastern.edu,https://careers.northeastern.edu/employers/,found
+56,175,University of North Carolina Chapel Hill,careercenter@unc.edu,https://careers.unc.edu/employers/,found
+57,180,Virginia Tech,cpd@vt.edu,https://career.vt.edu/employers.html,found
+58,185,Texas A&M University,cc_employer@tamu.edu,https://career.tamu.edu/employers/,found
+59,190,University of Massachusetts Amherst,ecarrier@umass.edu,https://www.umass.edu/careers/employers,found
+60,195,Wake Forest University,hutchens@wfu.edu,https://career.wfu.edu/employers/,found
+61,200,George Washington University,gwcareercenter@gwu.edu,https://careers.gwu.edu/employers,found
+62,205,Syracuse University,careers@syr.edu,https://careers.syr.edu/employers/,found
+63,210,Tulane University,recruit@tulane.edu,https://careers.tulane.edu/employers/,found
+64,215,University of Georgia,career@uga.edu,https://career.uga.edu/employers/,found
+65,220,Brandeis University,recruiting@brandeis.edu,https://www.brandeis.edu/hiatt/employers/index.html,found
+66,225,Boston College,employer.recruiting@bc.edu,https://www.bc.edu/offices/careers/employers.html,found
+67,230,University of Connecticut,studentjobs@uconn.edu,https://career.uconn.edu/employers/,found
+68,235,Rensselaer Polytechnic Institute,,https://careers.rpi.edu/employers/,not_found
+69,240,University of Miami,toppel@miami.edu,https://career.miami.edu/employers/,found
+70,245,University of Iowa,careercenter@uiowa.edu,https://careers.uiowa.edu/employers,found
+71,250,University of Arizona,employer@career.arizona.edu,https://career.arizona.edu/employers,found
+72,255,University of Oregon,career@uoregon.edu,https://career.uoregon.edu/employers/,found
+73,260,University of Utah,careersuccess@utah.edu,https://careers.utah.edu/employers/,found
+74,265,North Carolina State University,career-development@ncsu.edu,https://career.ncsu.edu/employers/,found
+75,270,Iowa State University,cyhire@iastate.edu,https://www.career.iastate.edu/employers/,found
+76,275,University of California Riverside,careerrecruiting@ucr.edu,https://career.ucr.edu/employers/,found
+77,280,Colorado State University,career_info@colostate.edu,https://career.colostate.edu/employers/,found
+78,285,Drexel University,scdcadminteam@drexel.edu,https://www.drexel.edu/scdc/employers/,found
+79,290,University of Delaware,udcareers@udel.edu,https://www.udel.edu/students/career-services/employers/,found
+80,295,American University,careercenter@american.edu,https://www.american.edu/careercenter/employers/,found
+81,300,University of Tennessee,centerforcareerdevelopmentemployerdevelopment@live.utk.edu,https://career.utk.edu/employers/,found
+82,305,University of Alabama,career@ua.edu,https://career.ua.edu/employers/,found
+83,310,University of Missouri,career@missouri.edu,https://career.missouri.edu/employers/,found
+84,315,University of Kentucky,hireblue@uky.edu,https://www.uky.edu/careercenter/employers,found
+85,320,Louisiana State University,career@lsu.edu,https://www.lsu.edu/careercenter/employers/,found
+86,325,University of Illinois Chicago,careerservices@uic.edu,https://careers.uic.edu/employers/,found
+87,330,University of South Florida,tpa-careers@usf.edu,https://www.usf.edu/career-services/employers/,found
+88,335,Temple University,careercenter@temple.edu,https://www.temple.edu/provost/careercenter/employers/,found
+89,340,Oregon State University,career@oregonstate.edu,https://career.oregonstate.edu/employers,found
+90,345,Auburn University,explore@auburn.edu,https://www.auburn.edu/administration/career-center/employers/,found
+91,350,University of Nebraska Lincoln,careerservices@unl.edu,https://careers.unl.edu/employers/,found
+92,355,Kansas State University,careercenter@ksu.edu,https://www.k-state.edu/ces/employers/,found
+93,360,University of Cincinnati,careerstudio@uc.edu,https://www.uc.edu/campus-life/careereducation/employers.html,found
+94,365,University of Oklahoma,careercenter@ou.edu,https://career.ou.edu/employers/,found
+95,370,University of Kansas,kucareer@ku.edu,https://career.ku.edu/employers,found
+96,375,University of Mississippi,office@career.olemiss.edu,https://career.olemiss.edu/employers/,found
+97,380,Virginia Commonwealth University,hirevcurams@vcu.edu,https://career.vcu.edu/employers/,found
+98,385,University of Nevada Las Vegas,careerworkforce@unlv.edu,https://www.unlv.edu/career/employers,found
+99,390,University of New Mexico,career4u@unm.edu,https://career.unm.edu/employers/,found
+100,395,Howard University,careerservices@howard.edu,https://careers.howard.edu/employers/,found
+101,400,University at Buffalo SUNY,mgt-crc@buffalo.edu,https://www.buffalo.edu/career-services/employers.html,found
+102,405,Stony Brook University,reportit@stonybrook.edu,https://www.stonybrook.edu/commcms/career-center/employers/,found
+103,410,University of Vermont,career@uvm.edu,https://www.uvm.edu/career/employers,found
+104,415,University of New Hampshire,caps@unh.edu,https://www.unh.edu/career-professional-success/employers,found
+105,420,University of Rhode Island,ccee@uri.edu,https://web.uri.edu/career/employers/,found
+106,425,West Virginia University,careerservices@mail.wvu.edu,https://career.wvu.edu/employers/,found
+107,430,George Mason University,careers@gmu.edu,https://careers.gmu.edu/employers/,found
+108,435,University of Houston,ucs@uh.edu,https://uh.edu/career-services/employers/,found
+109,440,Texas Tech University,careercenter@ttu.edu,https://www.depts.ttu.edu/careeercenter/employers/,found
+110,445,University of North Texas,careercenter@unt.edu,https://career.unt.edu/employers/,found
+111,450,Fordham University,fordhamfutures@fordham.edu,https://www.fordham.edu/career-services/employers/,found
+112,455,Villanova University,hirenova@villanova.edu,https://www1.villanova.edu/university/career-development/employers.html,found
+113,460,University of Denver,hire@du.edu,https://www.du.edu/career-center/employers/,found
+114,465,Illinois Institute of Technology,cmcgee1@illinoistech.edu,https://www.iit.edu/career-services/employers,found
+115,470,Worcester Polytechnic Institute,cdc@wpi.edu,https://www.wpi.edu/offices/cdc/employers,found
+116,475,Stevens Institute of Technology,,https://www.stevens.edu/career/employers,not_found
+117,480,Miami University Ohio,miamirecruiting@miamioh.edu,https://miamioh.edu/student-life/career/employers/,found
+118,485,University of San Diego,careers@sandiego.edu,https://www.sandiego.edu/careers/employers/,found
+119,490,University of Dayton,itservicecenter@udayton.edu,https://udayton.edu/career/employers/,found
+120,495,Marquette University,,https://www.marquette.edu/career-services-center/employers/,not_found
+121,500,Loyola University Chicago,careercenter@luc.edu,https://www.luc.edu/career/employers/,found
+122,505,DePaul University,dcrocke4@depaul.edu,https://www.depaul.edu/career-center/employers/,found
+123,510,University of San Francisco,careerservices@usfca.edu,https://www.usfca.edu/student-life/career-services/employers,found
+124,515,Santa Clara University,scuemployers@scu.edu,https://www.scu.edu/career/employers/,found
+125,520,Gonzaga University,careercenter@gonzaga.edu,https://www.gonzaga.edu/student-life/career/employers,found
+126,525,University of Portland,career@up.edu,https://www.up.edu/career/employers.html,found
+127,530,Seton Hall University,employers@shu.edu,https://www.shu.edu/career-development/employers.cfm,found
+128,535,Fairfield University,,https://www.fairfield.edu/career-center/employers/,not_found
+129,540,Xavier University,employer@xavier.edu,https://www.xavier.edu/career-services/employers,found
+130,545,University of the Pacific,careerservices@pacific.edu,https://www.pacific.edu/student-life/career-resource-center/employers,found
+131,550,Florida State University,mskipper@fsu.edu,https://career.fsu.edu/employers,found
+132,555,Florida International University,career@fiu.edu,https://career.fiu.edu/employers/,found
+133,560,University of Central Florida,csrecruit@ucf.edu,https://career.ucf.edu/employers/,found
+134,565,University of South Carolina,hireagamecock@mailbox.sc.edu,https://sc.edu/about/offices_and_divisions/career_center/employers/,found
+135,570,Clemson University,careercenter@clemson.edu,https://career.clemson.edu/employers/,found
+136,575,University of Arkansas,career@uark.edu,https://career.uark.edu/employers/,found
+137,580,Mississippi State University,career@career.msstate.edu,https://career.msstate.edu/employers/,found
+138,585,University of New Orleans,career@uno.edu,https://www.uno.edu/career-services/employers,found
+139,590,University of Louisville,ulcareer@louisville.edu,https://www.louisville.edu/career/employers/,found
+140,595,University of Memphis,tigertalent@memphis.edu,https://www.memphis.edu/career/employers/,found
+141,600,Old Dominion University,ccld@odu.edu,https://www.odu.edu/careerdevelopment/employers,found
+142,605,James Madison University,career@jmu.edu,https://www.jmu.edu/career/employers/,found
+143,610,College of William and Mary,hirethetribe@wm.edu,https://www.wm.edu/offices/career/employers/,found
+144,615,University of Richmond,hirespiders@richmond.edu,https://spidercareers.richmond.edu/employers/,found
+145,620,University of Scranton,careers@scranton.edu,https://www.scranton.edu/career/employers.shtml,found
+146,625,Duquesne University,careerdevelopment@duq.edu,https://www.duq.edu/student-life/career-services/employers/,found
+147,630,Saint Louis University,career_services@slu.edu,https://www.slu.edu/life-at-slu/career-services/employers.php,found
+148,635,University of Tulsa,canecareers@utulsa.edu,https://utulsa.edu/life/career-services/employers/,found
+149,640,Creighton University,,https://www.creighton.edu/current-students/career-center/employers/,not_found
+150,645,University of Idaho,careerservices@uidaho.edu,https://www.uidaho.edu/current-students/career-services/employers,found
+151,650,Baylor University,careercenter@baylor.edu,https://www.baylor.edu/career/employers/,found
+152,655,Texas Christian University,alconcenter@tcu.edu,https://careercenter.tcu.edu/employers/,found
+153,660,Southern Methodist University,hegicareercenter@smu.edu,https://www.smu.edu/career/employers,found
+154,665,University of Texas Dallas,recruit@utdallas.edu,https://career.utdallas.edu/employers/,found
+155,670,University of Texas San Antonio,employer.engagement@utsa.edu,https://career.utsa.edu/employers/,found
+156,675,University of Texas El Paso,recruit@utep.edu,https://www.utep.edu/career-center/employers/,found
+157,680,University of North Carolina Charlotte,career@charlotte.edu,https://career.uncc.edu/employers/,found
+158,685,University of North Carolina Greensboro,careers@uncg.edu,https://cci.uncg.edu/employers/,found
+159,690,Appalachian State University,careercenter@appstate.edu,https://career.appstate.edu/employers,found
+160,695,East Carolina University,career@ecu.edu,https://career.ecu.edu/employers/,found
+161,700,University of South Alabama,cdemployerteam@southalabama.edu,https://www.southalabama.edu/departments/career/employers.html,found
+162,705,Auburn University Montgomery,careerdc@aum.edu,https://www.aum.edu/career-development/employers/,found
+163,710,Jacksonville State University,cacosta@jsu.edu,https://www.jsu.edu/career/employers.html,found
+164,715,Ball State University,careercenter@bsu.edu,https://www.bsu.edu/career/employers,found
+165,720,Indiana State University,isu-career-center@indstate.edu,https://www.indstate.edu/career/employers,found
+166,725,University of Evansville,career@evansville.edu,https://www.evansville.edu/cscoffice/employers.cfm,found
+167,730,Butler University,khaganman@butler.edu,https://www.butler.edu/career/employers,found
+168,735,University of Indianapolis,proedge@uindy.edu,https://www.uindy.edu/career-development/employers,found
+169,740,Ohio University,career@ohio.edu,https://www.ohio.edu/career/employers/,found
+170,745,Kent State University,career@kent.edu,https://www.kent.edu/career/employers,found
+171,750,Bowling Green State University,stuemp@bgsu.edu,https://www.bgsu.edu/career-center/employers.html,found
+172,755,University of Toledo,rocketcareercenter@utoledo.edu,https://www.utoledo.edu/career/employers/,found
+173,760,Youngstown State University,oced@ysu.edu,https://ysu.edu/career-development-center/employers,found
+174,765,Cleveland State University,careers@csuohio.edu,https://www.csuohio.edu/career/employers,found
+175,770,University of Akron,career@uakron.edu,https://www.uakron.edu/career/employers/,found
+176,775,Wright State University,career_services@wright.edu,https://www.wright.edu/student-affairs/career-services/employers,found
+177,780,University of Dayton,itservicecenter@udayton.edu,https://udayton.edu/career/employers/,found
+178,785,Xavier University Ohio,employer@xavier.edu,https://www.xavier.edu/career-services/employers,found
+179,790,Montana State University,careers@montana.edu,https://www.montana.edu/careers/employers/,found
+180,795,University of Montana,traci.beighle@umontana.edu,https://www.umt.edu/career/employers/,found
+181,800,University of Wyoming,mharris48@uwyo.edu,https://www.uwyo.edu/career/employers/,found
+182,805,South Dakota State University,careers@sdstate.edu,https://www.sdstate.edu/career-and-academic-planning/employers,found
+183,810,North Dakota State University,ndsu.cac@ndsu.edu,https://www.ndsu.edu/career/employers/,found
+184,815,University of North Dakota,und.careerservices@und.edu,https://arts-sciences.und.edu/student-affairs/career-development/employers/,found
+185,820,University of South Dakota,career@usd.edu,https://www.usd.edu/student-services/career/employers,found
+186,825,University of Nebraska Omaha,unocareercentercba@unomaha.edu,https://www.unomaha.edu/student-life/career/employers.php,found
+187,830,Creighton University,careercenter@creighton.edu,https://www.creighton.edu/current-students/career-center/employers/,found
+188,835,University of Northern Iowa,webteam@uni.edu,https://careers.uni.edu/employers/,found
+189,840,Drake University,jill.batten@drake.edu,https://www.drake.edu/career/employers/,found
+190,845,University of Wisconsin Milwaukee,careerplan@uwm.edu,https://uwm.edu/career-planning-resources/employers/,found
+191,850,University of Wisconsin Green Bay,careers@uwgb.edu,https://www.uwgb.edu/career-education/employers/,found
+192,855,University of Wisconsin Eau Claire,arcc@uwec.edu,https://www.uwec.edu/career-services/employers/,found
+193,860,Marquette University,recruiting@marquette.edu,https://www.marquette.edu/career-services-center/employers/,found
+194,865,University of Minnesota Duluth,carserv@d.umn.edu,https://www.d.umn.edu/career/employers/,found
+195,870,Minnesota State University Mankato,recruit@mnsu.edu,https://mankato.mnstate.edu/career-development/employers/,found
+196,875,University of St Thomas Minnesota,hiretommies@stthomas.edu,https://www.stthomas.edu/career/employers/,found
+197,880,Hamline University,workshop@hamline.edu,https://www.hamline.edu/student-life/career-development/employers/,found
+198,885,Macalester College,careerexploration@macalester.edu,https://www.macalester.edu/career/employers/,found
+199,890,Carleton College,recruiting@carleton.edu,https://apps.carleton.edu/career/employers/,found
+200,895,University of Michigan Dearborn,umd-careers@umich.edu,https://umdearborn.edu/cecs/career-services/employers,found
+201,900,University of Michigan Flint,anriggs@umich.edu,https://www.umflint.edu/career/employers,found
+202,905,Western Michigan University,wmu-handshake@wmich.edu,https://wmich.edu/career/employers,found
+203,910,Central Michigan University,careers@cmich.edu,https://www.cmich.edu/career/employers,found
+204,915,Eastern Michigan University,uacdc@emich.edu,https://www.emich.edu/career/employers/,found
+205,920,Grand Valley State University,careers@gvsu.edu,https://www.gvsu.edu/careers/employers/,found
+206,925,Northern Michigan University,careers@nmu.edu,https://www.nmu.edu/careerservices/employers,found
+207,930,University of Massachusetts Boston,careers@umb.edu,https://www.umb.edu/career-services/employers/,found
+208,935,University of Massachusetts Lowell,career_services@uml.edu,https://www.uml.edu/student-services/career/employers/,found
+209,940,University of Massachusetts Dartmouth,admissions@umassd.edu,https://www.umassd.edu/career/employers/,found
+210,945,Bridgewater State University,careerservices@bridgew.edu,https://www.bridgew.edu/career/employers,found
+211,950,Salem State University,career@salemstate.edu,https://www.salemstate.edu/career/employers,found
+212,955,Worcester State University,asuccess@worcester.edu,https://www.worcester.edu/career-development/employers/,found
+213,960,University of New England,pccareerservices@une.edu,https://www.une.edu/career-development/employers,found
+214,965,University of Maine,umainecareercenter@maine.edu,https://umaine.edu/career/employers/,found
+215,970,University of Southern Maine,usmcareers@maine.edu,https://usm.maine.edu/career/employers/,found
+216,975,University of New Hampshire Manchester,caps@unh.edu,https://manchester.unh.edu/career/employers,found
+217,980,Southern New Hampshire University,careerdevelopment@snhu.edu,https://www.snhu.edu/employers,found
+218,985,Keene State College,ksc.careerservices@keene.edu,https://www.keene.edu/career/employers/,found
+219,990,Plymouth State University,career.development@plymouth.edu,https://www.plymouth.edu/career/employers/,found
+220,995,Rhode Island School of Design,careercenter@risd.edu,https://careers.risd.edu/employers/,found
+221,1000,Providence College,alumni@providence.edu,https://www.providence.edu/career-education/employers/,found
+222,1005,Bryant University,careers@bryant.edu,https://www.bryant.edu/career/employers/,found
+223,1010,Roger Williams University,ccpd@rwu.edu,https://www.rwu.edu/students/career-development/employers,found
+224,1015,Quinnipiac University,iq.qucareer@qu.edu,https://www.qu.edu/student-life/career-center/employers/,found
+225,1020,Sacred Heart University,employerengagement@sacredheart.edu,https://www.sacredheart.edu/career/employers/,found
+226,1025,Fairfield University,careers@fairfield.edu,https://www.fairfield.edu/career-center/employers/,found
+227,1030,University of Hartford,career@hartford.edu,https://www.hartford.edu/career-center/employers/,found
+228,1035,Central Connecticut State University,careers@ccsu.edu,https://www.ccsu.edu/career-services/employers,found
+229,1040,Southern Connecticut State University,careerservices@southernct.edu,https://www.southernct.edu/career/employers,found
+230,1045,Western Connecticut State University,admissions@wcsu.edu,https://www.wcsu.edu/career/employers/,found
+231,1050,Montclair State University,csamcareers@montclair.edu,https://www.montclair.edu/career-services/employers/,found
+232,1055,Rowan University,careers@rowan.edu,https://global.rowan.edu/career-advancement/employers/,found
+233,1060,Rider University,careers@rider.edu,https://www.rider.edu/career-development/employers,found
+234,1065,The College of New Jersey,career@tcnj.edu,https://career.tcnj.edu/employers/,found
+235,1070,Monmouth University,careerdevelopment@monmouth.edu,https://www.monmouth.edu/career-services/employers/,found
+236,1075,Kean University,career@kean.edu,https://www.kean.edu/offices/career-services/employers,found
+237,1080,William Paterson University,careerdevelopment@wpunj.edu,https://www.wpunj.edu/ccc/employers/,found
+238,1085,Stockton University,careers@stockton.edu,https://stockton.edu/career/employers/,found
+239,1090,Ramapo College of New Jersey,careercenter@ramapo.edu,https://www.ramapo.edu/career/employers/,found
+240,1095,New Jersey Institute of Technology,careers@njit.edu,https://www.njit.edu/career-development-services/employers,found
+241,1100,Stevens Institute of Technology,employerrelations@stevens.edu,https://www.stevens.edu/career/employers,found
+242,1105,Drew University,career@drew.edu,https://www.drew.edu/career/employers/,found
+243,1110,Fairleigh Dickinson University,career@fdu.edu,https://www.fdu.edu/career-development/employers/,found
+244,1115,Pace University,careers@pace.edu,https://www.pace.edu/career-services/employers,found
+245,1120,Iona University,careerdevelopment@iona.edu,https://www.iona.edu/student-life/career-development/employers,found
+246,1125,Manhattanville College,careers@mville.edu,https://www.mville.edu/career/employers/,found
+247,1130,Long Island University,liupostpr@gmail.com,https://liu.edu/career/employers,found
+248,1135,Hofstra University,careerdesign@hofstra.edu,https://www.hofstra.edu/career-center/employers/,found
+249,1140,Adelphi University,twilson@adelphi.edu,https://www.adelphi.edu/career-development/employers/,found
+250,1145,St Johns University,careerservices@stjohns.edu,https://www.stjohns.edu/career-services/employers,found
+251,1150,Fordham University Bronx,fordhamfutures@fordham.edu,https://www.fordham.edu/career-services/employers/,found
+252,1155,Manhattan College,careerdevelopment@manhattan.edu,https://www.manhattan.edu/campus-life/career-development/employers,found
+253,1160,City University of New York,careersuccess@cuny.edu,https://www.cuny.edu/current-students/career-success/employers/,found
+254,1165,Baruch College CUNY,admissions@baruch.cuny.edu,https://www.baruch.cuny.edu/career/employers/,found
+255,1170,Hunter College CUNY,career@hunter.cuny.edu,https://www.hunter.cuny.edu/care/employers,found
+256,1175,Queens College CUNY,eleanor.mavashev@qc.cuny.edu,https://www.qc.cuny.edu/career/employers/,found
+257,1180,Brooklyn College CUNY,careernews@brooklyn.cuny.edu,https://www.brooklyn.cuny.edu/web/aca_registrar_career/employers.php,found
+258,1185,Lehman College CUNY,career.services@lehman.cuny.edu,https://www.lehman.edu/career-services/employers/,found
+259,1190,University at Albany SUNY,careers@albany.edu,https://www.albany.edu/career/employers,found
+260,1195,SUNY Binghamton,hirebing@binghamton.edu,https://www.binghamton.edu/career/employers/,found
+261,1200,SUNY New Paltz,careers@newpaltz.edu,https://www.newpaltz.edu/career/employers/,found
+262,1205,SUNY Oswego,careerservices@oswego.edu,https://www.oswego.edu/career-services/employers,found
+263,1210,SUNY Geneseo,careers@geneseo.edu,https://www.geneseo.edu/career_development/employers,found
+264,1215,SUNY Fredonia,careers@fredonia.edu,https://www.fredonia.edu/career-development/employers,found
+265,1220,SUNY Cortland,career.services@cortland.edu,https://www2.cortland.edu/career/employers/,found
+266,1225,SUNY Brockport,career@brockport.edu,https://www.brockport.edu/offices/career/employers/,found
+267,1230,SUNY Plattsburgh,careers@plattsburgh.edu,https://www.plattsburgh.edu/academics/student-success/career/employers/,found
+268,1235,SUNY Oneonta,career@oneonta.edu,https://suny.oneonta.edu/career-development-center/employers,found
+269,1240,SUNY Potsdam,appliedlearning@potsdam.edu,https://www.potsdam.edu/students/career-services/employers,found
+270,1245,SUNY Old Westbury,careerplanning@oldwestbury.edu,https://www.oldwestbury.edu/academics/career-center/employers,found
+271,1250,Ithaca College,careers@ithaca.edu,https://www.ithaca.edu/career-services/employers,found
+272,1255,Marist College,career.services@marist.edu,https://www.marist.edu/career-services/employers,found
+273,1260,Siena College,tmcic@siena.edu,https://www.siena.edu/career/employers/,found
+274,1265,Skidmore College,employerrelations@skidmore.edu,https://www.skidmore.edu/career/employers/,found
+275,1270,Union College New York,careercenter@union.edu,https://www.union.edu/career-center/employers,found
+276,1275,Rensselaer Polytechnic Institute,younge6@rpi.edu,https://careers.rpi.edu/employers/,found
+277,1280,Clarkson University,career@clarkson.edu,https://www.clarkson.edu/career/employers,found
+278,1285,Alfred University,cdc@alfred.edu,https://www.alfred.edu/career-services/employers/,found
+279,1290,Saint Lawrence University,careers@stlawu.edu,https://www.stlawu.edu/career-center/employers,found
+280,1295,Hamilton College,ccadmin@hamilton.edu,https://www.hamilton.edu/offices/career-center/employers,found
+281,1300,Hobart and William Smith Colleges,hiringstudents@hws.edu,https://www.hws.edu/offices/career/employers/,found
+282,1305,Colgate University,colgaterecruiting@colgate.edu,https://www.colgate.edu/career/employers,found
+283,1310,Vassar College,cdo@vassar.edu,https://careers.vassar.edu/employers/,found
+284,1315,Bard College,cdo@bard.edu,https://www.bard.edu/cdo/employers/,found
+285,1320,Sarah Lawrence College,careerservices@sarahlawrence.edu,https://www.sarahlawrence.edu/career-development/employers/,found
+286,1325,New School,careerservices@newschool.edu,https://www.newschool.edu/career-development/employers/,found
+287,1330,Pratt Institute,career@pratt.edu,https://www.pratt.edu/student-life/career-and-professional-development/employers/,found
+288,1335,Parsons School of Design,careerservices@newschool.edu,https://www.newschool.edu/parsons/career-development/employers/,found
+289,1340,School of Visual Arts,cd@sva.edu,https://www.sva.edu/career/employers,found
+290,1345,Fashion Institute of Technology,fitnyc.csjb@fitnyc.edu,https://www.fitnyc.edu/career-and-internship-center/employers/,found
+291,1350,University of Baltimore,careercenter@ubalt.edu,https://www.ubalt.edu/campus-life/career-development/employers/,found
+292,1355,Towson University,careercenter@towson.edu,https://www.towson.edu/career/employers/,found
+293,1360,Salisbury University,careerservices@salisbury.edu,https://www.salisbury.edu/administration/student-affairs/career-services/employers/,found
+294,1365,Frostburg State University,careerservices@frostburg.edu,https://www.frostburg.edu/career/employers/,found
+295,1370,Coppin State University,careerservices@coppin.edu,https://www.coppin.edu/career/employers,found
+296,1375,Morgan State University,tasha.benn@morgan.edu,https://www.morgan.edu/career/employers,found
+297,1380,Bowie State University,careerdevelopment@bowiestate.edu,https://www.bowiestate.edu/campus-life/career-services/employers/,found
+298,1385,University of the District of Columbia,careerservices@udc.edu,https://www.udc.edu/career/employers/,found
+299,1390,American University Washington,careercenter@american.edu,https://www.american.edu/careercenter/employers/,found
+300,1395,Catholic University of America,careers@cua.edu,https://www.catholic.edu/career/employers/,found
+302,906,Spelman College,hbell@spelman.edu,https://www.spelman.edu/career-planning-and-development/,found
+303,909,Hampton University,shannon.fields@hamptonu.edu,https://home.hamptonu.edu/career/,found
+304,912,Tuskegee University,employment@tuskegee.edu,https://www.tuskegee.edu/career-center/,found
+305,915,Florida A&M University,cpdcenter@famu.edu,https://cpdcenter.famu.edu/,found
+306,918,NC A&T State University,sygentry@ncat.edu,https://www.ncat.edu/provost/career-services/,found
+307,921,Loyola University Maryland,thecareercenter@loyola.edu,https://www.loyola.edu/department/career-center/employers.html,found
+308,924,Saint Josephs University,recruit@sju.edu,https://www.sju.edu/offices/student-life/careers/employers,found
+309,927,Oberlin College,careers@oberlin.edu,https://www.oberlin.edu/career/employers,found
+310,930,Kenyon College,cdo@kenyon.edu,https://www.kenyon.edu/academics/career-development/,found
+311,933,Denison University,career@denison.edu,https://denison.edu/career/knowlton-center/employers,found
+312,936,College of Wooster,career@wooster.edu,https://apex.wooster.edu/channels/employer/,found
+313,939,Ohio Wesleyan University,careers@owu.edu,https://careers.owu.edu/channels/employer/,found
+314,942,Allegheny College,career@allegheny.edu,https://sites.allegheny.edu/career/contact/,found
+315,945,Rose-Hulman Institute of Technology,careers@rose-hulman.edu,https://www.rose-hulman.edu/career-services/for-recruiters-and-employers/,found
+316,948,Kettering University,careerservices@kettering.edu,https://www.kettering.edu/co-op/career-services,found
+317,951,Milwaukee School of Engineering,career-connections-center@msoe.edu,https://www.msoecareerconnections.com/channels/employer/,found
+318,954,Savannah College of Art and Design,talent@scad.edu,https://www.scad.edu/success/hire-scad-talent,found
+319,957,Furman University,career.engagement@furman.edu,https://www.furman.edu/career-services/contact/,found
+320,960,Wofford College,careercenter@wofford.edu,https://careercenter.wofford.edu/,found
+321,963,The Citadel,careercenter@citadel.edu,https://www.citadel.edu/career/contact-us/,found
+322,966,Samford University,career@samford.edu,https://www.samford.edu/departments/career-development-center/employer-services,found
+323,969,Dickinson College,career@dickinson.edu,https://communities.dickinson.edu/channels/employer/,found
+324,972,Gettysburg College,employers@gettysburg.edu,https://www.gettysburg.edu/offices/center-for-career-engagement/employers/,found
+325,975,Muhlenberg College,careercenter@muhlenberg.edu,https://www.muhlenberg.edu/aboutus/careercenter/employers/,found
+326,978,Bucknell University,hireabison@bucknell.edu,https://careercenter.bucknell.edu/channels/employer/,found
+327,981,Lafayette College,careers@lafayette.edu,https://gateway.lafayette.edu/channels/employer/,found
+328,984,Franklin and Marshall College,studentemployment@fandm.edu,https://www.fandm.edu/college-partners/employers/,found
+329,987,Trinity College Hartford,careers@trincoll.edu,https://careerlifedesign.trincoll.edu/channels/employer/,found
+330,990,Middlebury College,recruiting@middlebury.edu,https://www.middlebury.edu/careers-internships/employers,found
+331,993,Bowdoin College,cxd@bowdoin.edu,https://www.bowdoin.edu/cxd/employers/index.html,found
+332,996,Bates College,purposefulwork@bates.edu,https://www.bates.edu/purposeful-work/employers/,found
+333,999,Colby College,davisconnects@colby.edu,https://davisconnects.colby.edu/channels/employer/,found
+334,1002,Amherst College,recruiting@amherst.edu,https://careers.amherst.edu/channels/employer/,found
+335,1005,Williams College,recruiting@williams.edu,https://www.williams.edu/career-center/employer/,found
+336,1008,College of the Holy Cross,careers@holycross.edu,https://www.holycross.edu/support-and-resources/career-planning-center/,found
+337,1011,Grinnell College,recruit@grinnell.edu,https://career.grinnell.edu/channels/employer/,found
+338,1014,Lawrence University,careercenter@lawrence.edu,https://www.lawrence.edu/offices/career-center/hire-lawrence-students,found
+339,1017,Whitman College,recruit@whitman.edu,https://www.whitman.edu/career-prep/,found
+340,1020,Reed College,beyondreed@reed.edu,https://www.reed.edu/beyond-reed/employers/,found
+341,1023,Lewis and Clark College,hire@lclark.edu,https://college.lclark.edu/student_life/career_development/for_employers/,found
+342,1026,Willamette University,career-development@willamette.edu,https://willamette.edu/offices/careers/,found
+343,1029,University of Redlands,ocpd@redlands.edu,https://ocpd.redlands.edu/,found
+344,1032,Beloit College,goebels@beloit.edu,https://www.beloit.edu/offices/career-works/for-employers/,found
+345,1035,Knox College,careers@knox.edu,https://www.knox.edu/academics/internships/career-success/,found
+346,1038,St Norbert College,careers@snc.edu,https://www.snc.edu/careers/contactus.html,found
+347,1041,Elon University,careerservices@elon.edu,https://www.elon.edu/u/spdc/employers/,found
+348,1044,College of Charleston,careercenter@cofc.edu,https://charleston.edu/career-center/employers/,found
+349,1047,Presbyterian College,kalane@presby.edu,https://www.presby.edu/campus-life/career-professional-development/employers/,found
+353,1059,Cal Poly San Luis Obispo,cs-recruiting@calpoly.edu,https://careerservices.calpoly.edu/recruit-here,found
+354,1062,Cal Poly Pomona,career@cpp.edu,https://careercenter.cpp.edu/channels/employer/,found
+355,1065,CSU Fullerton,careercenter@fullerton.edu,https://www.fullerton.edu/career/recruiters/,found
+356,1068,CSU Long Beach,cdc.careerlink@csulb.edu,https://www.csulb.edu/career-development-center/employers/,found
+357,1071,CSU Northridge,career.center@csun.edu,https://www.csun.edu/career-center/employers,found
+358,1074,CSU Sacramento,careercenter@csus.edu,https://www.csus.edu/student-affairs/centers-programs/career-center/employers/,found
+359,1077,San Diego State University,career.center@sdsu.edu,https://career.sdsu.edu/employers/,found
+360,1080,San Jose State University,careercenter@sjsu.edu,https://www.sjsu.edu/careercenter/employers/,found
+361,1083,San Francisco State University,career@sfsu.edu,https://career.sfsu.edu/employers,found
+362,1086,CSU East Bay,csueb_career@csueastbay.edu,https://www.csueastbay.edu/career/employers/,found
+363,1089,Cal State LA,careerservices@calstatela.edu,https://www.calstatela.edu/career/employers,found
+364,1092,CSU Dominguez Hills,careerservices@csudh.edu,https://www.csudh.edu/career-services/employers/,found
+365,1095,Indiana University of Pennsylvania,career-development@iup.edu,https://www.iup.edu/career/employers/,found
+366,1098,Slippery Rock University,career.education@sru.edu,https://www.sru.edu/offices/career-education-and-development/employers,found
+367,1101,Millersville University,career@millersville.edu,https://www.millersville.edu/careerservices/employers/,found
+368,1104,Shippensburg University,career@ship.edu,https://www.ship.edu/career-center/employers/,found
+369,1107,West Chester University,career@wcupa.edu,https://www.wcupa.edu/career/employers/,found
+403,1209,Shepherd University,jobweb@shepherd.edu,https://www.shepherd.edu/career-center/information-for-employers,found
+404,1212,Fairmont State University,careers@fairmontstate.edu,https://www.fairmontstate.edu/student-services/career-development/,found
+405,1215,Bethune-Cookman University,jenkinsr@cookman.edu,https://www.cookman.edu/currentstudents/career-services/,found
+406,1218,Florida Memorial University,megan.aderele@fmuniv.edu,https://www.fmuniv.edu/career-development-center/,found
+407,1221,Paine College,careerservices@paine.edu,https://www.paine.edu/web/campus-life/career-services,found
+408,1224,Clark Atlanta University,cholt@cau.edu,https://cpd.cau.edu/channels/employer/,found
+409,1227,Albany State University,careerservices@asurams.edu,https://www.asurams.edu/enrollment-management/office-of-career-services/,found
+410,1230,Fort Valley State University,simmonsr@fvsu.edu,https://www.fvsu.edu/students/office-of-career-advancement,found
+411,1233,Savannah State University,dawsons@savannahstate.edu,https://savannahstate.edu/career-services/,found
+412,1236,Valdosta State University,careerops@valdosta.edu,https://www.valdosta.edu/student/student-services/career-services/,found
+413,1239,PennWest California University,recruit@commonwealthu.edu,https://career.pennwest.edu/channels/employer/,found
+414,1242,Earlham College,handshake@earlham.edu,https://centers.earlham.edu/resources/college-recruiter/,found
+415,1245,Capital University Ohio,careerdevelopment@capital.edu,https://www.capital.edu/student-life/career-development/for-employers/,found
+416,1248,Gordon College,cci@gordon.edu,https://www.gordon.edu/academics/resources/cci/information-for-employers,found
+417,1251,Endicott College,bcampbel@endicott.edu,https://www.endicott.edu/internships-careers/information-for-employers,found
+418,1254,Anna Maria College,careerservices@annamaria.edu,https://annamaria.edu/campus-life/career-leadership-center/,found
+419,1257,Assumption University,careerdevelopment@assumption.edu,https://career.assumption.edu/contact/,found
+420,1260,Stonehill College,careerdevelopment@stonehill.edu,https://stonehill.edu/offices-services/career-development/,found
+421,1263,Merrimack College,employers@merrimack.edu,https://career.merrimack.edu/contact/,found
+422,1266,Emmanuel College MA,careercenter@emmanuel.edu,https://careercenter.emmanuel.edu/,found
+423,1269,Longwood University,brankleykd@longwood.edu,https://www.longwood.edu/career/career-success-services-for-employers/,found
+424,1272,Radford University,pmcgraw@radford.edu,https://www.radford.edu/career/employers.html,found
+425,1275,Norfolk State University,careerservices@nsu.edu,https://www.nsu.edu/Campus-Life/Services-Resources/Career-Services,found
+426,1278,Elizabeth City State University,tgibbs@ecsu.edu,https://www.ecsu.edu/student-life/career-dev.php,found
+427,1281,Fayetteville State University,dosborn@uncfsu.edu,https://www.uncfsu.edu/life-fsu/student-services-and-organizations/career-services/for-employers,found
+428,1284,Winston-Salem State University,careersvcs@wssu.edu,https://www.wssu.edu/student-life/career-development-services/,found
+429,1287,Shaw University,careerdevelopment@shawu.edu,https://www.shawu.edu/Employers-Recruit-Shaw/,found
+430,1290,St Augustines University,careerservices@st-aug.edu,https://www.st-aug.edu/career-services/,found
+431,1293,Sul Ross State University,careers@sulross.edu,https://www.sulross.edu/career-services,found
+432,1296,Texas A&M University Kingsville,hirejavelinas@tamuk.edu,https://www.tamuk.edu/careerengagement/employers.html,found
+433,1299,Texas A&M International University,careerservices@tamiu.edu,https://www.tamiu.edu/career/,found
+434,1302,Midwestern State University,cmc@msutexas.edu,https://msutexas.edu/career/employer-resources.php,found
+435,1305,Fort Lewis College,careerservices@fortlewis.edu,https://careers.fortlewis.edu/,found
+436,1308,Western Colorado University,businesscareers@western.edu,https://western.edu/campus-life/career-services/employers/,found
+437,1311,Adams State University,careerservices@adams.edu,https://www.adams.edu/students/career-services/,found
+438,1314,Colorado Mesa University,career@coloradomesa.edu,https://www.coloradomesa.edu/career/employers/index.html,found
+439,1317,Metropolitan State University Denver,c2hub@msudenver.edu,https://www.msudenver.edu/classroom-to-career-hub/employers/,found
+440,1320,Regis University Colorado,careers@regis.edu,https://one.regis.edu/centers-and-institutes/ccpd/employer-information,found
+441,1323,Eastern Oregon University,careers@eou.edu,https://www.eou.edu/career/employer-relations/,found
+442,1326,Western Oregon University,careerservices@wou.edu,https://wou.edu/professional-pathways/,found
+443,1329,Linfield University,career@linfield.edu,https://www.linfield.edu/career/employers/index.html,found
+444,1332,George Fox University,wcurtis@georgefox.edu,https://www.georgefox.edu/offices/career-academic-planning/employers/,found
+445,1335,Boise State University,career@boisestate.edu,https://www.boisestate.edu/career/employers/,found
+446,1338,Idaho State University,careers@isu.edu,https://www.isu.edu/career/,found
+448,1344,University of Hawaii Manoa,careers@hawaii.edu,https://manoa.hawaii.edu/careercenter/employers/,found
+449,1347,University of Alaska Anchorage,uaa_career@alaska.edu,https://www.uaa.alaska.edu/students/career/employers,found
+450,1350,University of Alaska Fairbanks,uaf-career@alaska.edu,https://www.uaf.edu/career/employers/,found
+451,1353,New Mexico State University,hirenmsu@nmsu.edu,https://careerservices.nmsu.edu/employers/,found
+452,1356,New Mexico Tech,careerservices@nmt.edu,https://www.nmt.edu/studentaffairs/careerservices/employerinfo.php,found
+453,1359,Northern Arizona University,career@nau.edu,https://in.nau.edu/career/recruiting-at-nau/,found
+454,1362,Eastern Kentucky University,oacs@eku.edu,https://www.eku.edu/oacs/contact-us/,found
+455,1365,Western Kentucky University,careerhelp@wku.edu,https://www.wku.edu/career/contact.php,found
+456,1368,Murray State University,msu.careerservices@murraystate.edu,https://murraystate.edu/about/Offices/CareerServices/employers/,found
+457,1371,Morehead State University,careerservices@moreheadstate.edu,https://www.moreheadstate.edu/success/Career-Services/Employers,found
+458,1374,Middle Tennessee State University,career@mtsu.edu,https://www.mtsu.edu/career/employer/,found
+459,1377,Tennessee State University,tsucareer@tnstate.edu,https://www.tnstate.edu/careers/,found
+460,1380,Tennessee Tech University,career@tntech.edu,https://www.tntech.edu/career/employers/,found
+461,1383,Belmont University,careerdevelopment@belmont.edu,https://www.belmont.edu/career-development/recruit.html,found
+462,1386,Lipscomb University,careerdevelopment@lipscomb.edu,https://lipscomb.edu/employers,found
+463,1389,University of the South Sewanee,careers@sewanee.edu,https://new.sewanee.edu/crss/career-readiness/,found
+464,1392,Rhodes College,recruiting@rhodes.edu,https://sites.rhodes.edu/careerservices/information-employers/recruiting,found
+465,1395,Southwestern University,recruitapirate@southwestern.edu,https://www.southwestern.edu/center-for-career-and-professional-development/employers/,found
+466,1398,Trinity University Texas,careerservices@trinity.edu,https://trinity.edu/directory/departments-offices/center-experiential-learning-and-career-success/,found
+467,1401,University of the Incarnate Word,careers@uiwtx.edu,https://my.uiw.edu/career/employers.html,found
+468,1404,St Marys University Texas,rattlercareers@stmarytx.edu,https://careercenter.stmarytx.edu/channels/employer-resources/,found
+469,1407,Texas A&M University Commerce,careerdev@tamuc.edu,https://tamuc.edu/campusLife/campusServices/careerDevelopment/,found
+470,1410,West Texas A&M University,wtcareer@wtamu.edu,https://www.wtamu.edu/student-support/career-services/cs-contact.html,found
+501,1002,Swarthmore College,career@swarthmore.edu,https://www.swarthmore.edu/career-services/connect-employers,found
+502,1004,Haverford College,hc-ccpa@haverford.edu,https://www.haverford.edu/hire-a-ford,found
+503,1006,Bryn Mawr College,recruit@brynmawr.edu,https://www.brynmawr.edu/inside/offices-services/career-civic-engagement-center/,found
+504,1008,Davidson College,jomassenberg@davidson.edu,https://www.davidson.edu/offices-and-services/matthews-center-career-development/,found
+505,1010,Pomona College,recruiting@pomona.edu,https://cdo.pomona.edu/channels/employer/,found
+506,1012,Claremont McKenna College,employers@cmc.edu,https://www.cmc.edu/soll-center/employers,found
+507,1014,Scripps College,cpr@scrippscollege.edu,https://www.scrippscollege.edu/student-services/career-planning-resources,found
+508,1016,Pitzer College,careerservices@pitzer.edu,https://www.pitzer.edu/offices/career-services/employers,found
+509,1018,Occidental College,careers@oxy.edu,https://www.oxy.edu/student-life/career-services/employers,found
+510,1020,Chapman University,career@chapman.edu,https://www.chapman.edu/campus-services/career-professional-development/,found
+511,1022,Loyola Marymount University,cpdemployerrelations@lmu.edu,https://careers.lmu.edu/channels/employer/,found
+512,1024,Pepperdine University,seavercareers@pepperdine.edu,https://seaver.pepperdine.edu/career-services/employers/,found
+513,1026,Whittier College,careercenter@whittier.edu,https://www.whittier.edu/careers/recruit,found
+514,1028,Harvey Mudd College,career_services@hmc.edu,https://www.hmc.edu/career-services/employers/,found
+515,1030,Olin College of Engineering,pgp@olin.edu,https://www.olin.edu/student-life-career-services/employers,found
+516,1032,Michigan Technological University,career@mtu.edu,https://www.mtu.edu/career/about/contact/,found
+517,1034,Missouri University of Science and Technology,career@mst.edu,https://career.mst.edu/careerfair/employers/,found
+518,1036,South Dakota School of Mines,careerservices@sdsmt.edu,https://www.sdsmt.edu/student-life/support-and-services/career-services/,found
+519,1038,Florida Institute of Technology,career@fit.edu,https://www.fit.edu/career/employers/,found
+520,1040,Embry-Riddle Aeronautical University,eraujobs@erau.edu,https://careerservices.erau.edu/for-employers,found
+521,1042,John Carroll University,careerservices@jcu.edu,https://visit.jcu.edu/student-life/career-services/employers,found
+522,1044,Canisius University,careers@canisius.edu,https://www.canisius.edu/student-experience/griff-center-student-success/career-development/,found
+523,1046,Le Moyne College,careers@lemoyne.edu,https://www.lemoyne.edu/student-advising-support/career-advising/information-for-employers/,found
+524,1048,St Bonaventure University,career@sbu.edu,https://www.sbu.edu/academics/academic-resources/career-professional-readiness-center/,found
+525,1050,Shenandoah University,career@su.edu,https://www.su.edu/career-services/career-services-for-employers/,found
+526,1052,Roanoke College,place@roanoke.edu,https://www.roanoke.edu/place,found
+527,1054,Hollins University,careercenter@hollins.edu,https://www.hollins.edu/beyond-hollins/career-center-and-life-design/for-employers/,found
+528,1056,Sweet Briar College,careerservices@sbc.edu,https://www.sbc.edu/career-services/for-employers/,found
+529,1058,Mary Baldwin University,msdull@marybaldwin.edu,https://marybaldwin.edu/mccree-center-for-life-success/,found
+530,1060,Randolph-Macon College,theedge@rmc.edu,https://www.rmc.edu/academics/career-preparation/edge-career-center/,found
+531,1062,Bridgewater College Virginia,careercenter@bridgewater.edu,https://www.bridgewater.edu/life-at-bridgewater/career-development/,found
+532,1064,Eastern Mennonite University,careerservices@emu.edu,https://emu.edu/careers/employers,found
+533,1066,Hampden-Sydney College,career@hsc.edu,https://www.hsc.edu/academics/career-center/employers,found
+534,1068,University of Lynchburg,careers@lynchburg.edu,https://www.lynchburg.edu/student-life/center-for-career-engagement-opportunities-ceo/,found
+535,1070,Valparaiso University,career.center@valpo.edu,https://www.valpo.edu/career-center/contact-us/,found
+536,1072,Taylor University,callingandcareer@taylor.edu,https://www.taylor.edu/about/offices/calling-career-office/for-employers,found
+537,1074,Wheaton College Illinois,cvc.recruiting@wheaton.edu,https://www.wheaton.edu/life-at-wheaton/cvc/for-employers/,found
+538,1076,Elmhurst University,cpe@elmhurst.edu,https://www.elmhurst.edu/academics/academic-centers/cpe/contact-us/,found
+539,1078,Aurora University,employers@aurora.edu,https://aurora.edu/student-life/campus-services/career-services/employer-partnerships/,found
+540,1080,Concordia University Chicago,career.services@cuchicago.edu,https://www.cuchicago.edu/concordia-experience/student-services/career-services/,found
+541,1082,North Park University,careers@northpark.edu,https://www.northpark.edu/outcomes/career-development-office/employers/,found
+542,1084,Augustana College Illinois,recruiting@augustana.edu,https://www.augustana.edu/academics/core/employers,found
+543,1086,Millikin University,studentsuccesscareers@millikin.edu,https://millikin.edu/campus-life/campus-services/academic-support/student-success-center/career-services,found
+544,1088,Bradley University,careers@bradley.edu,https://www.bradley.edu/campus/smith-career-center/employer-career-resources/,found
+545,1090,Illinois Wesleyan University,ccenter@iwu.edu,https://www.iwu.edu/career-center/employers/,found
+546,1092,Azusa Pacific University,careerdev@apu.edu,https://www.apu.edu/career/,found
+547,1094,Biola University,career.development@biola.edu,https://www.biola.edu/career-center/employers,found
+548,1096,Point Loma Nazarene University,careerservices@pointloma.edu,https://www.pointloma.edu/career-services,found
+549,1098,Vanguard University,careerservices@vanguard.edu,https://www.vanguard.edu/resources/career-services/for-employers,found
+550,1100,Miles College,careerservices@miles.edu,https://www.miles.edu/office-career-services,found
+551,1102,Stillman College,careerservices@stillman.edu,https://stillman.edu/administration/division-of-strategic-initiatives/career-services/,found
+552,1104,Talladega College,clittlejohn@talladega.edu,https://www.talladega.edu/career-pathways/,found
+553,1106,Oakwood University,vwright@oakwood.edu,https://oakwood.edu/life-at-oakwood/career-services/,found
+554,1108,Lane College,cpi@lanecollege.edu,https://www.lanecollege.edu/lane-life/handshake/employers,found
+555,1110,Rust College,careers@rustcollege.edu,https://rustcollege.edu/career-services-center/,found
+556,1112,Tougaloo College,careerservices@tougaloo.edu,https://www.tougaloo.edu/student-life/career-services,found
+557,1114,Alcorn State University,careerservices@alcorn.edu,https://careerservices.alcorn.edu/channels/employer/,found
+558,1116,Mississippi Valley State University,careerservices@mvsu.edu,https://www.mvsu.edu/Career-Services,found
+559,1118,LeMoyne-Owen College,careerservices@loc.edu,https://careers.loc.edu/,found
+560,1120,Fisk University,careerplanning@fisk.edu,https://www.fisk.edu/about/administration/division-of-student-affairs/career-planning-and-development/,found
+561,1122,Virginia State University,careerservices@vsu.edu,https://www.vsu.edu/career-services/contact-us.php,found
+562,1124,Virginia Union University,workforcedevelopment@vuu.edu,https://www.vuu.edu/academics-at-union/student-success/workforce-development-and-training,found
+564,1128,Jackson State University,careerservices@jsums.edu,https://www.jsums.edu/careers/,found
+565,1130,Morehouse College,recruiter@morehouse.edu,https://careerdevelopment.morehouse.edu/channels/employer/,found
+566,1132,Loras College,jeffrey.roberts@loras.edu,https://loras.edu/career-services/,found
+568,1136,Eureka College,careerservices@eureka.edu,https://www.eureka.edu/student-life/career-services/employer/,found
+570,1140,Hope International University,careerservices@hiu.edu,https://www.hiu.edu/current-students/career-services/,found
+571,1142,Blackburn College,career.services@blackburn.edu,https://blackburn.edu/career-services-experiential-learning/,found
+574,1148,North Central College,careers@noctrl.edu,https://www.northcentralcollege.edu/hire-our-students,found
+582,1164,Pepperdine University Graziadio,careerservices@pepperdine.edu,https://bschool.pepperdine.edu/career-services/,found
+583,1166,Wabash College,career@wabash.edu,https://www.wabash.edu/career/employers/,found
+584,1168,Principia College,careers@principia.edu,https://www.principia.edu/student-life/career-services/,found
+585,1170,Westmont College,career@westmont.edu,https://www.westmont.edu/careerservices/employers,found
